@@ -1,4 +1,4 @@
-<img width="628" height="743" alt="image" src="https://github.com/user-attachments/assets/d36a9f93-55f8-4d7e-9a9e-a6a3e9f4c218" /># EX No.4.1. CUT SECTION OF SOLIDS
+EX No.4.1. CUT SECTION OF SOLIDS
 ## DATE:
 
 ## AIM
@@ -116,56 +116,56 @@ Step 5: Draw the sectional view
        8. Do not hatch the holes, bores, or empty spaces.
 
        9. Use thin lines for hatching and thicker lines for visible outlines.
+       
 Step 6: Draw the isometric view
 
-Draw the isometric axes: one vertical axis and two axes inclined at 30° to the horizontal.
-Construct the base plate in isometric form using the dimensions from the orthographic views.
-Draw the rounded ends and curved edges of the base plate.
+        1. Draw the isometric axes: one vertical axis and two axes inclined at 30° to the horizontal.
+       
+        2. Construct the base plate in isometric form using the dimensions from the orthographic views.
+        
+        3. Draw the rounded ends and curved edges of the base plate.
 
-Construct the raised cylindrical boss on the base.
+        4. Construct the raised cylindrical boss on the base.
 
-Represent the circular top surfaces as isometric ellipses.
+        5. Represent the circular top surfaces as isometric ellipses.
 
-Draw the central bore and counterbore as concentric isometric ellipses.
+        6. Draw the central bore and counterbore as concentric isometric ellipses.
 
-Show the two mounting holes on the base plate.
+        7. Show the two mounting holes on the base plate.
 
-Draw the visible edges of the component using continuous thick lines.
+        8. Draw the visible edges of the component using continuous thick lines.
 
-Remove unwanted construction lines and complete the isometric representation.
+        9. Remove unwanted construction lines and complete the isometric representation.
 
 
 
 Step 7: Dimensioning and finishing
 
-Add the overall dimensions and the dimensions of the individual features.
+        1. Add the overall dimensions and the dimensions of the individual features.
 
-Indicate the diameters of all circular features using the Ø symbol.
+        2. Indicate the diameters of all circular features using the Ø symbol.
 
-Mark the radius of the rounded ends using the R symbol.
+        3. Mark the radius of the rounded ends using the R symbol.
 
-Add the centre lines and hidden lines wherever necessary.
+        4. Add the centre lines and hidden lines wherever necessary.
 
-Ensure that the dimensions are clear and do not overlap.
+        5. Ensure that the dimensions are clear and do not overlap.
 
-Check that the top, front, sectional, and isometric views agree with one another.
+        6. Check that the top, front, sectional, and isometric views agree with one another.
 
-Darken the final outlines and erase unnecessary construction lines.
+        7. Darken the final outlines and erase unnecessary construction lines.
 
-Complete the title block with the drawing title, scale, date, and other required details.
+        8. Complete the title block with the drawing title, scale, date, and other required details.
 
-Important: Some small dimensions in the supplied image are difficult to read clearly. Before preparing the final drawing, verify the exact mounting-hole spacing, counterbore depth, and base dimensions from the original drawing or your instructor's specification.
-
-
-
-
-
-
+<img width="756" height="593" alt="Screenshot 2026-11-30 201930" src="https://github.com/user-attachments/assets/8ce17ae5-8c1b-4e41-b132-867c248bf932" />
 
 
 ## OUTPUT:
+<img width="787" height="555" alt="image" src="https://github.com/user-attachments/assets/641c0265-4d79-4e95-b77d-eee695509373" />
+
 
 ## RESULT:
+
 
 Thus, the cut section for solid model is created.
 
